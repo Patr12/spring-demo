@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Login</title>
+	<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+	<main class="auth-shell">
+		<section class="auth-panel">
+			<p class="eyebrow">Welcome back</p>
+			<h1>Login</h1>
+			<p class="support">Enter your account details to continue.</p>
+
+			<p class="notice success" th:if="${message}" th:text="${message}"></p>
+			<p class="notice error" th:if="${error}" th:text="${error}"></p>
+
+			<form method="post" action="/login" class="form">
+				<label>
+					<span>Email</span>
+					<input type="email" name="email" placeholder="you@example.com" required>
+				</label>
+				<label>
+					<span>Password</span>
+					<input type="password" name="password" placeholder="Your password" required>
+				</label>
+				<button type="submit">Login</button>
+			</form>
+
+			<p class="switch">No account? <a href="/register">Create one</a></p>
+		</section>
+	</main>
+</body>
+</html>

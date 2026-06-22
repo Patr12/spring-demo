@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en"
+
+xmlns:th="http://www.thymeleaf.org">
+
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+Bank Dashboard
+</title>
+
+
+
+<style>
+
+
+*{
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+
+body{
+
+    margin:0;
+
+    background:#f1f5f9;
+
+    color:#333;
+
+}
+
+
+
+.home-shell{
+
+    padding:30px;
+
+}
+
+
+
+/* Navbar */
+
+.topbar{
+
+    background:#0f172a;
+
+    color:white;
+
+    padding:20px 30px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.topbar strong{
+
+    font-size:25px;
+
+}
+
+
+
+.secondary{
+
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+}
+
+
+.secondary:hover{
+
+    background:#dc2626;
+
+}
+
+
+
+
+
+/* Welcome */
+
+
+.welcome{
+
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.eyebrow{
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+}
+
+
+
+.welcome h1{
+
+    font-size:35px;
+
+    margin:10px 0;
+
+}
+
+
+
+.welcome p{
+
+    color:#64748b;
+
+}
+
+
+
+
+
+
+
+/* Cards */
+
+
+.cards{
+
+
+    margin-top:30px;
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+
+    gap:25px;
+
+
+}
+
+
+
+
+
+.card{
+
+
+    background:white;
+
+
+    padding:25px;
+
+
+    border-radius:20px;
+
+
+    text-align:center;
+
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.card:hover{
+
+
+    transform:translateY(-5px);
+
+
+}
+
+
+
+.card h3{
+
+
+    color:#475569;
+
+
+}
+
+
+
+.card p{
+
+
+    font-size:40px;
+
+
+    font-weight:bold;
+
+
+    color:#2563eb;
+
+
+}
+
+
+
+
+
+
+
+.profile{
+
+
+    margin-top:30px;
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+    padding:25px;
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+
+.profile span{
+
+
+    background:white;
+
+
+    color:#2563eb;
+
+
+    padding:5px 15px;
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+
+</style>
+
+
+</head>
+
+
+
+
+
+
+<body>
+
+
+
+<main class="home-shell">
+
+
+
+
+
+<nav class="topbar">
+
+
+<strong>
+🏦 Uchumi Bank
+</strong>
+
+
+
+<form method="post" action="/logout">
+
+
+<button class="secondary">
+
+Logout
+
+</button>
+
+
+</form>
+
+
+
+</nav>
+
+
+
+
+
+
+
+
+<section class="welcome">
+
+
+<p class="eyebrow">
+
+Dashboard
+
+</p>
+
+
+
+<h1>
+
+Welcome,
+
+<span th:text="${user.username != null ? user.username : user.email}">
+
+User
+
+</span>
+
+👋
+
+
+</h1>
+
+
+
+<p>
+
+Email:
+
+<span th:text="${user.email}">
+
+email
+
+</span>
+
+</p>
+
+
+
+
+<div class="profile">
+
+
+<p style="color: #f1f5f9;">
+
+Role:
+
+<span th:text="${user.role}">
+
+CUSTOMER
+
+</span>
+
+
+</p>
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="cards">
+
+
+
+<div class="card">
+
+
+<h3>
+
+Customers
+
+</h3>
+
+
+<p th:text="${totalCustomers}">
+
+0
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+
+Accounts
+
+</h3>
+
+
+<p th:text="${totalAccounts}">
+
+0
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+
+Loans
+
+</h3>
+
+
+<p th:text="${totalLoans}">
+
+0
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h3>
+
+Transactions
+
+</h3>
+
+
+<p th:text="${totalTransactions}">
+
+0
+
+</p>
+
+
+</div>
+
+
+
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+
+</body>
+
+</html>

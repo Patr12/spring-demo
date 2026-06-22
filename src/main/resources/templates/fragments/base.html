@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title th:text="${title}">
+    Home System
+</title>
+
+
+<link rel="stylesheet"
+      href="/styles.css">
+
+</head>
+
+
+<body>
+
+
+<nav class="topbar">
+
+    <strong>
+        Banking System
+    </strong>
+
+
+    <div>
+
+        <span th:text="${user.username}">
+            User
+        </span>
+
+
+        <form method="post"
+              action="/logout"
+              style="display:inline">
+
+            <button type="submit"
+                    class="secondary">
+
+                Logout
+
+            </button>
+
+        </form>
+
+    </div>
+
+
+</nav>
+
+
+
+<main>
+
+    <div th:fragment="content">
+
+        Page Content
+
+    </div>
+
+
+</main>
+
+
+</body>
+
+</html>

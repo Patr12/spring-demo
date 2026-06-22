@@ -9,7 +9,7 @@
 [INFO] 
 [INFO] --- resources:3.5.0:resources (default-resources) @ demo ---
 [INFO] Copying 1 resource from src\main\resources to target\classes
-[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] Copying 4 resources from src\main\resources to target\classes
 [INFO] 
 [INFO] --- compiler:3.15.0:compile (default-compile) @ demo ---
 [INFO] Nothing to compile - all classes are up to date.
@@ -35,30 +35,30 @@
 
  :: Spring Boot ::                (v4.1.0)
 
-2026-06-20T13:10:28.505+03:00  INFO 24984 --- [demo] [           main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 25.0.3 with PID 24984 (D:\project\26\01\a1\demo\target\classes started by patri in D:\project\26\01\a1\demo)
-2026-06-20T13:10:28.511+03:00  INFO 24984 --- [demo] [           main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
-2026-06-20T13:10:28.513+03:00 DEBUG 24984 --- [demo] [           main] o.s.boot.SpringApplication               : Loading source class com.example.demo.DemoApplication
-2026-06-20T13:10:28.596+03:00 DEBUG 24984 --- [demo] [           main] ConfigServletWebServerApplicationContext : Refreshing org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@1863d2fe
-2026-06-20T13:10:29.821+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\patri\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar
-2026-06-20T13:10:29.824+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\patri\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar
-2026-06-20T13:10:29.840+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
-2026-06-20T13:10:29.878+03:00  INFO 24984 --- [demo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-06-20T13:10:29.901+03:00  INFO 24984 --- [demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-06-20T13:10:29.903+03:00  INFO 24984 --- [demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-06-20T13:10:29.982+03:00 DEBUG 24984 --- [demo] [           main] b.w.c.s.WebApplicationContextInitializer : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
-2026-06-20T13:10:29.985+03:00  INFO 24984 --- [demo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1388 ms
-2026-06-20T13:10:30.017+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
-2026-06-20T13:10:30.019+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
-2026-06-20T13:10:30.054+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.s.f.OrderedRequestContextFilter    : Filter 'requestContextFilter' configured for use
-2026-06-20T13:10:30.057+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.s.f.OrderedCharacterEncodingFilter : Filter 'characterEncodingFilter' configured for use
-2026-06-20T13:10:30.058+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.s.filter.OrderedFormContentFilter  : Filter 'formContentFilter' configured for use
-2026-06-20T13:10:30.210+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.a.AutoConfigurationPackages        : @EnableAutoConfiguration was declared on a class in the package 'com.example.demo'. Automatic @Repository and @Entity scanning is enabled.
-2026-06-20T13:10:30.383+03:00 DEBUG 24984 --- [demo] [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 4 mappings in 'requestMappingHandlerMapping'
-2026-06-20T13:10:30.454+03:00 DEBUG 24984 --- [demo] [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2026-06-20T13:10:30.484+03:00 DEBUG 24984 --- [demo] [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
-2026-06-20T13:10:30.549+03:00 DEBUG 24984 --- [demo] [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
-2026-06-20T13:10:30.680+03:00  INFO 24984 --- [demo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-06-20T13:10:30.697+03:00 DEBUG 24984 --- [demo] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+2026-06-20T13:32:18.701+03:00  INFO 20888 --- [demo] [           main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 25.0.3 with PID 20888 (D:\project\26\01\a1\demo\target\classes started by patri in D:\project\26\01\a1\demo)
+2026-06-20T13:32:18.707+03:00  INFO 20888 --- [demo] [           main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-06-20T13:32:18.709+03:00 DEBUG 20888 --- [demo] [           main] o.s.boot.SpringApplication               : Loading source class com.example.demo.DemoApplication
+2026-06-20T13:32:18.801+03:00 DEBUG 20888 --- [demo] [           main] ConfigServletWebServerApplicationContext : Refreshing org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@42a15bdc
+2026-06-20T13:32:19.958+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\patri\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar
+2026-06-20T13:32:19.987+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : Code archive: C:\Users\patri\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar
+2026-06-20T13:32:19.991+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.t.s.TomcatServletWebServerFactory  : None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
+2026-06-20T13:32:20.051+03:00  INFO 20888 --- [demo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-20T13:32:20.094+03:00  INFO 20888 --- [demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-20T13:32:20.097+03:00  INFO 20888 --- [demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-06-20T13:32:20.201+03:00 DEBUG 20888 --- [demo] [           main] b.w.c.s.WebApplicationContextInitializer : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2026-06-20T13:32:20.204+03:00  INFO 20888 --- [demo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1402 ms
+2026-06-20T13:32:20.226+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2026-06-20T13:32:20.228+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-06-20T13:32:20.274+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.s.f.OrderedRequestContextFilter    : Filter 'requestContextFilter' configured for use
+2026-06-20T13:32:20.277+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.s.f.OrderedCharacterEncodingFilter : Filter 'characterEncodingFilter' configured for use
+2026-06-20T13:32:20.278+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.s.filter.OrderedFormContentFilter  : Filter 'formContentFilter' configured for use
+2026-06-20T13:32:20.448+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.a.AutoConfigurationPackages        : @EnableAutoConfiguration was declared on a class in the package 'com.example.demo'. Automatic @Repository and @Entity scanning is enabled.
+2026-06-20T13:32:20.577+03:00 DEBUG 20888 --- [demo] [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 9 mappings in 'requestMappingHandlerMapping'
+2026-06-20T13:32:20.602+03:00 DEBUG 20888 --- [demo] [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-06-20T13:32:20.620+03:00 DEBUG 20888 --- [demo] [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 2 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-06-20T13:32:20.702+03:00 DEBUG 20888 --- [demo] [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-06-20T13:32:20.823+03:00  INFO 20888 --- [demo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-20T13:32:20.838+03:00 DEBUG 20888 --- [demo] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
 
 
 ============================
@@ -203,6 +203,24 @@ Positive matches:
 
    TaskSchedulingConfigurations.ThreadPoolTaskSchedulerBuilderConfiguration#threadPoolTaskSchedulerBuilder matched:
       - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TemplateEngineConfigurations.DefaultTemplateEngineConfiguration#templateEngine matched:
+      - @ConditionalOnMissingBean (types: org.thymeleaf.spring6.ISpringTemplateEngine; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ThymeleafAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.thymeleaf.templatemode.TemplateMode', 'org.thymeleaf.spring6.SpringTemplateEngine' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.DefaultTemplateResolverConfiguration matched:
+      - @ConditionalOnMissingBean (names: defaultTemplateResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebMvcConfiguration matched:
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebMvcConfiguration.ThymeleafViewResolverConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.view.AbstractCachingViewResolver' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebMvcConfiguration.ThymeleafViewResolverConfiguration#thymeleafViewResolver matched:
+      - @ConditionalOnMissingBean (names: thymeleafViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
 
    TomcatServletWebServerAutoConfiguration matched:
       - @ConditionalOnClass found required classes 'jakarta.servlet.ServletRequest', 'org.apache.catalina.startup.Tomcat', 'org.apache.coyote.UpgradeProtocol', 'org.springframework.boot.tomcat.servlet.TomcatServletWebServerFactory' (OnClassCondition)
@@ -354,6 +372,30 @@ Negative matches:
       Did not match:
          - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.scheduling.config.internalScheduledAnnotationProcessor (OnBeanCondition)
 
+   TemplateEngineConfigurations.ReactiveTemplateEngineConfiguration:
+      Did not match:
+         - did not find reactive web application classes (OnWebApplicationCondition)
+
+   ThymeleafAutoConfiguration.DataAttributeDialectConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.github.mxab.thymeleaf.extras.dataattribute.dialect.DataAttributeDialect' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafSecurityDialectConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'org.thymeleaf.extras.springsecurity6.dialect.SpringSecurityDialect', 'org.springframework.security.web.server.csrf.CsrfToken' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebFluxConfiguration:
+      Did not match:
+         - did not find reactive web application classes (OnWebApplicationCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebLayoutConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'nz.net.ultraq.thymeleaf.layoutdialect.LayoutDialect' (OnClassCondition)
+
+   ThymeleafAutoConfiguration.ThymeleafWebMvcConfiguration#resourceUrlEncodingFilter:
+      Did not match:
+         - @ConditionalOnEnabledResourceChain did not find class org.webjars.WebJarVersionLocator (OnEnabledResourceChainCondition)
+
    TomcatMetricsAutoConfiguration:
       Did not match:
          - @ConditionalOnClass did not find required class 'io.micrometer.core.instrument.binder.tomcat.TomcatMetrics' (OnClassCondition)
@@ -430,32 +472,78 @@ Unconditional classes:
 
 
 
-2026-06-20T13:10:30.707+03:00  INFO 24984 --- [demo] [           main] com.example.demo.DemoApplication         : Started DemoApplication in 2.891 seconds (process running for 3.49)
-2026-06-20T13:10:30.710+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state LivenessState changed to CORRECT
-2026-06-20T13:10:30.712+03:00 DEBUG 24984 --- [demo] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
-2026-06-20T13:12:18.948+03:00  INFO 24984 --- [demo] [nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-06-20T13:12:18.950+03:00  INFO 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-06-20T13:12:18.952+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
-2026-06-20T13:12:18.953+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
-2026-06-20T13:12:18.956+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@71638a9a
-2026-06-20T13:12:18.957+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@714db78f
-2026-06-20T13:12:18.959+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2026-06-20T13:12:18.959+03:00  INFO 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
-2026-06-20T13:12:18.969+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
-2026-06-20T13:12:18.969+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/health", parameters={}
-2026-06-20T13:12:18.983+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.HomeController#home()
-2026-06-20T13:12:18.983+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.HomeController#health()
-2026-06-20T13:12:19.012+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-06-20T13:12:19.012+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2026-06-20T13:12:19.015+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [{status=ok, message=Demo Spring Boot server is running}]
-2026-06-20T13:12:19.015+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [{time=2026-06-20T10:12:19.000499900Z, status=UP}]
-2026-06-20T13:12:19.059+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
-2026-06-20T13:12:19.059+03:00 DEBUG 24984 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:32:20.842+03:00  INFO 20888 --- [demo] [           main] com.example.demo.DemoApplication         : Started DemoApplication in 2.856 seconds (process running for 3.499)
+2026-06-20T13:32:20.846+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state LivenessState changed to CORRECT
+2026-06-20T13:32:20.850+03:00 DEBUG 20888 --- [demo] [           main] o.s.b.a.ApplicationAvailabilityBean      : Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2026-06-20T13:32:29.339+03:00  INFO 20888 --- [demo] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-20T13:32:29.358+03:00  INFO 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-20T13:32:29.364+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-06-20T13:32:29.378+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-06-20T13:32:29.392+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@4ec186d9
+2026-06-20T13:32:29.397+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@7f3658e
+2026-06-20T13:32:29.407+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-06-20T13:32:29.423+03:00  INFO 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 60 ms
+2026-06-20T13:32:29.462+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/login", parameters={}
+2026-06-20T13:32:29.524+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#loginPage(String, Model)
+2026-06-20T13:32:29.668+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:32:30.346+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:32:48.969+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : POST "/register", parameters={masked}
+2026-06-20T13:32:48.971+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#register(String, String, String, String, Model)
+2026-06-20T13:32:48.983+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-20T13:32:48.985+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-20T13:32:49.504+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/login", parameters={masked}
+2026-06-20T13:32:49.506+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#login(String, String, HttpSession, Model)
+2026-06-20T13:32:49.540+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-20T13:32:49.543+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-20T13:32:49.559+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/home", parameters={}
+2026-06-20T13:32:49.560+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#home(HttpSession, Model)
+2026-06-20T13:32:49.565+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:32:49.673+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:33:03.481+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : POST "/register", parameters={masked}
+2026-06-20T13:33:03.508+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#register(String, String, String, String, Model)
+2026-06-20T13:33:03.512+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-20T13:33:03.523+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-20T13:33:03.528+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/login?registered", parameters={masked}
+2026-06-20T13:33:03.530+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#loginPage(String, Model)
+2026-06-20T13:33:03.533+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:33:03.536+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:33:03.625+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : POST "/login", parameters={masked}
+2026-06-20T13:33:03.626+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#login(String, String, HttpSession, Model)
+2026-06-20T13:33:03.628+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-9] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-20T13:33:03.629+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-20T13:33:03.633+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/home;jsessionid=5096023016752E39850D63E009176681", parameters={masked}
+2026-06-20T13:33:03.635+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#home(HttpSession, Model)
+2026-06-20T13:33:03.636+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:33:03.654+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:33:03.694+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/home", parameters={}
+2026-06-20T13:33:03.695+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#home(HttpSession, Model)
+2026-06-20T13:33:03.696+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:33:03.699+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:33:15.335+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : POST "/register", parameters={masked}
+2026-06-20T13:33:15.335+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#register(String, String, String, String, Model)
+2026-06-20T13:33:15.335+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-20T13:33:15.335+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-20T13:33:15.348+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/login?registered", parameters={masked}
+2026-06-20T13:33:15.351+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#loginPage(String, Model)
+2026-06-20T13:33:15.351+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:33:15.369+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:33:15.493+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : POST "/login", parameters={masked}
+2026-06-20T13:33:15.527+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#login(String, String, HttpSession, Model)
+2026-06-20T13:33:15.533+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] o.s.web.servlet.view.RedirectView        : View name [redirect:], model {}
+2026-06-20T13:33:15.533+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2026-06-20T13:33:15.533+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/home;jsessionid=3AE8B6D19A3E0770B7078937C87AE145", parameters={masked}
+2026-06-20T13:33:15.545+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#home(HttpSession, Model)
+2026-06-20T13:33:15.548+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-6] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:33:15.555+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-06-20T13:33:15.599+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/home", parameters={}
+2026-06-20T13:33:15.601+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.demo.AuthController#home(HttpSession, Model)
+2026-06-20T13:33:15.601+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] o.s.w.s.v.ContentNegotiatingViewResolver : Selected '*/*' given [*/*]
+2026-06-20T13:33:15.611+03:00 DEBUG 20888 --- [demo] [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  04:27 min
-[INFO] Finished at: 2026-06-20T13:14:50+03:00
+[INFO] Total time:  10:45 min
+[INFO] Finished at: 2026-06-20T13:42:59+03:00
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.1.0:run (default-cli) on project demo: Process terminated with exit code: -1 -> [Help 1]
 [ERROR] 
