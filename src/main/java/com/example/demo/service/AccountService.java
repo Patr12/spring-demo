@@ -21,6 +21,14 @@ public class AccountService {
      @Autowired
      private TransactionRepository transactionRepository;
 
+    public AccountService(
+        AccountRepository accountRepository,
+        TransactionRepository transactionRepository){
+        this.accountRepository=accountRepository;
+        this.transactionRepository=transactionRepository;
+
+     }
+
     public Account deposit(String accountNumber, BigDecimal amount){
         Account account = accountRepository.findByAccountNumber(accountNumber);
 
@@ -57,24 +65,10 @@ public class AccountService {
         
     }
 
+    public Account create(Account account){
 
-    private final AccountRepository repo;
+    return accountRepository.save(account);
 
-
-public AccountService(AccountRepository repo){
-
-this.repo=repo;
-
-}
-
-
-
-public Account create(Account account){
-
-return repo.save(account);
-
-}
-
-
+    }
 
 }

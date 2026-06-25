@@ -8,7 +8,7 @@ public interface AccountRepository
 extends JpaRepository<Account,Long>{
 
 
-Optional<Account> 
+Account 
 findByAccountNumber(String accountNumber);
 
 
